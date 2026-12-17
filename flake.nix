@@ -1,8 +1,8 @@
 {
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
 
-    wrappers.url = "github:birdeehub/nix-wrapper-modules";
+    wrappers.url = "github:nix-community/nix-wrapper-modules";
     wrappers.inputs.nixpkgs.follows = "nixpkgs";
 
     matugen-nvim.url = "github:senal-d-a-gunaratna/matugen.nvim";
